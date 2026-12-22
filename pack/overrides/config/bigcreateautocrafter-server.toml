@@ -1,0 +1,23 @@
+#Maximum width (in crafters) of a single region.
+# Default: 9
+# Range: 1 ~ 64
+maxRegionWidth = 9
+#Maximum height (in crafters) of a single region.
+# Default: 9
+# Range: 1 ~ 64
+maxRegionHeight = 9
+#Maximum number of regions (crafter groups) per profile.
+# Default: 8
+# Range: 1 ~ 64
+maxRegionsPerProfile = 8
+#Maximum number of profiles a single player may own.
+# Default: 16
+# Range: 1 ~ 256
+maxProfilesPerPlayer = 16
+#How long (seconds) a package without recipe waits in the packager of a registered region for the package
+#of the same order that carries the recipe (orders whose ingredients come from several packagers).
+#While it waits, that packager unpacks nothing else. 0 = do not wait (Create's behaviour: items are filled in
+#one after another, which can put them into the wrong crafters).
+# Default: 300
+# Range: 0 ~ 3600
+splitOrderWaitSeconds = 300

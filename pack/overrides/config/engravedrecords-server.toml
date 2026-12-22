@@ -1,0 +1,52 @@
+#Maximum size of an uploaded music file in kilobytes.
+#DE: Maximale Groesse einer hochgeladenen Musikdatei in Kilobyte.
+# Default: 32768
+# Range: 64 ~ 131072
+maxUploadKilobytes = 32768
+#Maximum length of a song in seconds.
+#DE: Maximale Laenge eines Liedes in Sekunden.
+# Default: 600
+# Range: 5 ~ 3600
+maxTrackSeconds = 600
+#How much disk space all songs together may use in the world folder (megabytes).
+#DE: Wie viel Speicher alle Lieder zusammen im Weltordner belegen duerfen (Megabyte).
+# Default: 1024
+# Range: 16 ~ 1048576
+maxStorageMegabytes = 1024
+#Cooldown per player between two uploads in seconds.
+#DE: Wartezeit pro Spieler zwischen zwei Uploads in Sekunden.
+# Default: 10
+# Range: 0 ~ 3600
+uploadCooldownSeconds = 10
+#If true, only operators (level 2) may upload songs.
+#DE: Wenn true, duerfen nur Operatoren (Level 2) Lieder hochladen.
+uploadRequiresOp = false
+#How many 30 KB pieces are sent per tick and player when songs are distributed (2 = about 1.2 MB/s).
+#DE: Wie viele 30-KB-Stuecke pro Tick und Spieler beim Verteilen der Lieder gesendet werden (2 = ca. 1,2 MB/s).
+# Default: 2
+# Range: 1 ~ 64
+sendChunksPerTick = 8
+#Maximum length of a microphone recording (Simple Voice Chat) in seconds.
+#DE: Maximale Laenge einer Mikrofon-Aufnahme (Simple Voice Chat) in Sekunden.
+# Default: 300
+# Range: 5 ~ 600
+maxRecordingSeconds = 300
+#Title of microphone recordings. %s is replaced by the player name. Empty = in the language of the recording player
+#("Recording by %s", German: "Aufnahme von %s").
+#DE: Titel von Mikrofon-Aufnahmen. %s wird durch den Spielernamen ersetzt. Leer = in der Sprache des aufnehmenden Spielers.
+recordingTitle = "Aufnahme von %s"
+#How many 30 KB pieces are sent per tick to all players together (8 = about 4.8 MB/s). Players take turns.
+#DE: Wie viele 30-KB-Stuecke pro Tick an alle Spieler zusammen gesendet werden (8 = ca. 4,8 MB/s). Die Spieler sind abwechselnd dran.
+# Default: 8
+# Range: 1 ~ 512
+sendChunksPerTickTotal = 8
+#How much disk space the songs of one player may use (megabytes, 0 = no limit per player).
+#DE: Wie viel Speicher die Lieder eines Spielers belegen duerfen (Megabyte, 0 = kein Limit pro Spieler).
+# Default: 0
+# Range: 0 ~ 1048576
+maxStorageMegabytesPerPlayer = 0
+#How many players may upload at the same time. Each upload reserves its full size in memory.
+#DE: Wie viele Spieler gleichzeitig hochladen duerfen. Jeder Upload reserviert seine volle Groesse im Arbeitsspeicher.
+# Default: 2
+# Range: 1 ~ 64
+maxConcurrentUploads = 2

@@ -1,0 +1,4 @@
+#Maximum effective magical wind in metres/second. Default matches the strongest existing Draft and maximum sail bonus. Natural wind is unchanged when no spell applies.
+# Default: 424.0
+# Range: 1.0 ~ 2048.0
+maxEffectiveWindSpeed = 424.0

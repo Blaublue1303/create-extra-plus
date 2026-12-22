@@ -1,0 +1,19 @@
+#Maximum distance in blocks between the player and a crafter array.
+#Only the crafter the player looks at (or has marked) is used as a starting point; there is no world search.
+# Default: 8
+# Range: 2 ~ 32
+maxDistance = 8
+#Maximum width/height of a crafter array the scanner follows.
+# Default: 9
+# Range: 1 ~ 16
+maxArraySize = 9
+#Allow inserting only the available ingredients when some are missing.
+allowPartialTransfer = true
+#Minimum ticks between two transfer requests of the same player.
+# Default: 10
+# Range: 0 ~ 200
+transferCooldownTicks = 10
+#Profile ids that are disabled, e.g. ["createcrafterprofiles:crushing_wheel_21"].
+disabledProfiles = []
+#Log scan and transfer details to the server log.
+debugLogging = false

@@ -1,0 +1,26 @@
+#Largest radius players can set, in chunks. 0 = only the anchor's own chunk, 2 = 5x5 chunks.
+#DE: Groesster einstellbarer Radius in Chunks. 0 = nur der eigene Chunk, 2 = 5x5 Chunks.
+# Default: 2
+# Range: 0 ~ 8
+maxRadius = 2
+#Radius a freshly placed anchor starts with.
+#DE: Radius, mit dem ein frisch platzierter Anker startet.
+# Default: 1
+# Range: 0 ~ 8
+defaultRadius = 1
+#Anchors on Create contraptions and trains load the chunks around their current position.
+#DE: Anker auf Create-Contraptions und Zuegen laden die Chunks um ihre aktuelle Position.
+loadOnContraptions = true
+#Anchors on Sable ships keep the ship loaded and load the chunks around it.
+#DE: Anker auf Sable-Schiffen halten das Schiff geladen und laden die Chunks um seine Position.
+loadOnSableShips = true
+#Maximum number of active anchors per dimension, including anchors on contraptions, trains and ships (0 = unlimited).
+#DE: Hoechstzahl aktiver Anker pro Dimension, inklusive Anker auf Contraptions, Zuegen und Schiffen (0 = unbegrenzt).
+# Default: 0
+# Range: 0 ~ 100000
+maxAnchorsPerDimension = 0
+#Maximum number of active anchors per player in each dimension, counting standing anchors, anchors on contraptions and trains and anchors on ships (0 = unlimited).
+#DE: Hoechstzahl aktiver Anker pro Spieler und Dimension, inklusive Anker auf Contraptions, Zuegen und Schiffen (0 = unbegrenzt).
+# Default: 0
+# Range: 0 ~ 100000
+maxAnchorsPerPlayer = 0

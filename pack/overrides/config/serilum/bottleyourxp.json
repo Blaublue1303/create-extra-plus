@@ -1,0 +1,19 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Bottle Your Xp -> Config",
+	"Enable Bottle Your Xp": {
+		"//": "Whether Bottle Your Xp is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"damageOnCreation": {
+		"//": "If enabled, damages the user whenever they create an experience bottle.",
+		"value": true
+	},
+	"halfHeartDamageAmount": {
+		"//": "The amount of damage the user takes times half a heart when creating an experience bottle. min: 1, max: 20",
+		"value": 1
+	},
+	"rawXpConsumedOnCreation": {
+		"//": "The amount of raw xp it takes to produce an experience bottle. Be careful when setting this too low, as it may enable xp duplication. min: 0, max: 100",
+		"value": 10
+	}
+}

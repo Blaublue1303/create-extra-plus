@@ -1,0 +1,46 @@
+[spatial]
+	#Blink distance at level one; each extra level adds half this range.
+	# Default: 32
+	# Range: 4 ~ 128
+	blinkRange = 32
+	# Default: 32
+	# Range: 0 ~ 128
+	safeSearchRadius = 32
+	# Default: 8
+	# Range: 1 ~ 32
+	safeSearchStep = 8
+	# Default: 256
+	# Range: 1 ~ 1024
+	maximumPreloadedChunks = 256
+	# Default: 2000000
+	# Range: 1 ~ 16000000
+	maximumCollisionProbes = 2000000
+	# Default: 10
+	# Range: 10 ~ 1200
+	minimumVoyageTransitTicks = 10
+	#Allowed voyage targets, including operator debug voyages. Add optional dimension IDs here.
+	allowedDimensions = ["minecraft:overworld", "minecraft:the_nether", "minecraft:the_end", "aether:the_aether"]
+
+	[spatial.phaseVessel]
+		#Timed phase duration at level I. Gravity and supporting contacts remain native.
+		# Default: 3.0
+		# Range: 0.5 ~ 30.0
+		durationSeconds = 3.0
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		extraSecondsPerLevel = 0.5
+		# Default: 35
+		# Range: 0 ~ 1000
+		manaCost = 35
+		# Default: 5
+		# Range: 0 ~ 1000
+		extraManaPerLevel = 5
+		# Default: 35
+		# Range: 1 ~ 600
+		cooldownSeconds = 35
+		#Maximum mobile recovery window; afterward restore a validated clear pose or hold safely for repair.
+		# Default: 40
+		# Range: 0 ~ 40
+		recoveryTicks = 40
+		#Allow external ISS magic projectiles to pass through a phased vessel. Does not grant damage immunity.
+		evadeMagicProjectiles = false

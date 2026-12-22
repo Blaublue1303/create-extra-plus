@@ -1,0 +1,11 @@
+#AUTO: the crafter you look at, otherwise the marked array. MANUAL: only the marked array.
+#Allowed Values: AUTO, MANUAL
+targetMode = "AUTO"
+#Preselect the first profile that fits both the recipe and the array.
+autoSuggestProfile = true
+#Default choice when ingredients are missing (can be changed in the profile dialog).
+#Allowed Values: ABORT, INSERT_AVAILABLE, INSERT_AVAILABLE_WARN
+defaultMissingMode = "ABORT"
+#Stock Keeper: last package address used per crafter profile, as "profile_id=address".
+#Filled automatically when you send a crafting order; choosing the profile again restores the address.
+stockKeeperAddresses = []

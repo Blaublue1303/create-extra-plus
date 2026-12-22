@@ -1,0 +1,7 @@
+#How much disk space downloaded songs may use in .minecraft/engravedrecords_cache (megabytes, 0 = no limit).
+#The songs not played for the longest time are deleted first; they are downloaded again when needed.
+#DE: Wie viel Speicher heruntergeladene Lieder in .minecraft/engravedrecords_cache belegen duerfen (Megabyte, 0 = kein Limit).
+#Die am laengsten nicht gespielten Lieder werden zuerst geloescht und bei Bedarf neu geladen.
+# Default: 512
+# Range: 0 ~ 1048576
+maxCacheMegabytes = 512

@@ -1,0 +1,29 @@
+[wormhole]
+	#LOW: 16 x 8, MEDIUM: 24 x 12, HIGH: configurable 32 x 16 by default.
+	#Allowed Values: LOW, MEDIUM, HIGH
+	geometryQuality = "HIGH"
+	#Peak magical mote caps: 30 / 100 / 180. Stable holds use about 16 percent; Minecraft particle settings further reduce these.
+	#Allowed Values: LOW, MEDIUM, HIGH
+	particleQuality = "MEDIUM"
+	# Default: 32
+	# Range: 16 ~ 64
+	highRadialSegments = 32
+	# Default: 16
+	# Range: 8 ~ 32
+	highLongitudinalRings = 16
+	#Legacy setting retained for config compatibility; planar spheres leave FOV unchanged.
+	cameraEffects = true
+	#Legacy setting retained for config compatibility; planar eclipse uses geometry, not fog changes.
+	transitFog = true
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	transitVolume = 0.5
+	#Extra space for passenger cameras around the complete family sphere.
+	# Default: 10.0
+	# Range: 4.0 ~ 64.0
+	sphereMargin = 10.0
+	# Default: 3.0
+	# Range: 1.0 ~ 32.0
+	eclipseGap = 3.0
+	#Keep opaque concealment, reduce field animation and radial/orbiting particles.
+	reducedEffects = false

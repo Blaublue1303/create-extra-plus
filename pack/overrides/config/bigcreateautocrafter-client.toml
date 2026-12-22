@@ -1,0 +1,7 @@
+#Moves the profile tag on the Stock Keeper window down by this many GUI pixels
+#(0 = next to the search row). Useful when another mod draws something at the same place.
+# Default: 0
+# Range: 0 ~ 400
+tagOffsetY = 0
+#Switch the selected profile or region by scrolling the mouse wheel over the profile tag.
+scrollToSwitch = true

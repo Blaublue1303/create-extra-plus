@@ -1,0 +1,8 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"simulatedcoasters:coaster_cart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:crushing_wheel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:mechanical_mixer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:tripwire_hook"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simulated:rope_coupling"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
