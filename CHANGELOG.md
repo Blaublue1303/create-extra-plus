@@ -14,6 +14,7 @@ Minecraft 1.21.1, NeoForge 21.1.268. Changes since 4.0:
 - Create Bugfixes
 - Engraved Records
 - Bottle Your Xp
+- I'm Fast
 - Libraries: Absolute Core, Collective, Knot, MezzConfig, UI Lib, YAML Config
 
 **Removed**

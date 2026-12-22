@@ -1,12 +1,13 @@
 name: Pack
 
 # Every push and pull request checks the pack and builds the zip.
-# Actions > Pack > Run workflow (on main) also creates the GitHub release v<version from pack/manifest.json>.
+# Pushing the tag v<version>, or Actions > Pack > Run workflow on main, also creates the GitHub release v<version from pack/manifest.json>.
 # The CurseForge upload runs in Blaublue1303/curseforge_upload.
 
 on:
   push:
     branches: [main]
+    tags: ['v*']
   pull_request:
   workflow_dispatch:
 
@@ -28,6 +29,7 @@ jobs:
             and ([.files[].projectID]|length==(unique|length))' pack/manifest.json > /dev/null
           v=$(jq -er .version pack/manifest.json)
           [[ "$v" =~ ^[0-9]+(\.[0-9]+)+$ ]]
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "v$v" ]; then echo "::error::Tag does not match version $v"; exit 1; fi
           awk -v h="## $v" '$0==h{f=1;next} /^## /{f=0} f' CHANGELOG.md > notes.md
           grep -q '[^[:space:]]' notes.md || { echo "::error::CHANGELOG.md has no section '## $v'"; exit 1; }
           if find pack -name '*.jar' | grep .; then echo "::error::Mod jars do not belong in this repository"; exit 1; fi
@@ -42,7 +44,7 @@ jobs:
 
   release:
     needs: build
-    if: ${{ github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' }}
+    if: ${{ startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
